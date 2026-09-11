@@ -1,6 +1,6 @@
 # Hey, I'm Kush 👋
 
-CS Student @ PDEU | Sem 2 | Building at the intersection of AI, Finance & Robotics
+CS Student @ PDEU | Sem 3 | Building at the intersection of AI, Finance & Robotics
 
 ## 🔭 Currently exploring different domains , hustling and actively participating in hackathons
 
